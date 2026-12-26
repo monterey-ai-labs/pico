@@ -1,0 +1,19 @@
+Module,Item,Quantity,Specification,USD line total,Grams installed,Price basis,Source
+Case,Phone cradle,1,"PA12 shell, soft corner pads and captive latch",26.00,24,Allowance,
+Case,Body frame,1,"Backpack chassis, shoulder bridge and hip yoke",48.00,51,Allowance,
+Case,Motion controller,1,ROBOTIS OpenRB-150 · TTL bus,28.64,13,Listed,https://robotis.us/products/openrb-150
+Case,Phone interface,1,Seeed Studio XIAO ESP32S3 · Bluetooth LE,7.49,3,Allowance,https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html
+Case,Balance sensor,1,Adafruit LSM6DS3TR-C · accelerometer and gyroscope,9.95,1.7,Listed,https://www.digikey.com/en/products/detail/adafruit-industries-llc/4503/16637690
+Case,Battery,1,"LiperiAir 4S · 550 mAh, 14.8 V, XT30",13.99,57,Listed,https://rcbattery.com/liperiair-550mah-4s-100c-14-8v-lipo-battery-with-xt30-plug.html
+Case,Leg regulator,1,"Pololu D42V110F9 · 9 V, 10 A",69.95,15,Listed,https://www.pololu.com/product/5676
+Case,Logic regulator,1,"Pololu D24V10F5 · 5 V, 1 A",13.95,1,Listed,https://www.pololu.com/product/2831
+Case,Power and safety board,1,"Fused branches, cutoff, signal routing and loom",24.05,27,Allowance,
+Legs,Smart joints,10,ROBOTIS DYNAMIXEL XC330-T288-T · five per leg,1033.90,230,Listed,https://robotis.us/products/dynamixel-xc330-t288-t
+Legs,Contact sensors,4,SparkFun small force sensors · heel and toe on each side,43.80,2,Allowance,https://www.sparkfun.com/force-sensitive-resistor-small.html
+Legs,Joint brackets,10,"Custom aluminum frames, pivot supports and screws",85.00,55,Allowance,
+Legs,Leg links,4,"45 mm thigh and shin, left and right",34.00,25,Allowance,
+Legs,Foot assemblies,2,42 × 76 mm plates with rubber soles and pressure pads,24.00,32,Allowance,
+Arms,Shoulder and elbow servos,6,KST X06 V6.0 · three per arm,239.94,36,Listed,https://kstservos.com/collections/x-series/products/x06-v6-0-hv-micro-digital-metal-gear-glider-1-8kg-torque-servo-motor
+Arms,Arm regulator,1,"Pololu D36V50F6 · 6 V, 5.5 A",44.95,7,Listed,https://www.pololu.com/product/4092
+Arms,Servo controller,1,"Adafruit PCA9685 · 16 channels, bare board",14.95,5.5,Listed,https://www.adafruit.com/product/815
+Arms,Arm links and hands,2,"47 + 45 mm links, horns, pivots and soft palms",40.00,28,Allowance,

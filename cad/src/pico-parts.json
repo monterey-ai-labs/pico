@@ -1,0 +1,190 @@
+{
+  "parts": [
+    {
+      "item": "Phone cradle",
+      "model": "PA12 shell, soft corner pads and captive latch",
+      "qty": 1,
+      "cents": 2600,
+      "grams": 24,
+      "source": null,
+      "section": "Case",
+      "estimate": true
+    },
+    {
+      "item": "Body frame",
+      "model": "Backpack chassis, shoulder bridge and hip yoke",
+      "qty": 1,
+      "cents": 4800,
+      "grams": 51,
+      "source": null,
+      "section": "Case",
+      "estimate": true
+    },
+    {
+      "item": "Motion controller",
+      "model": "ROBOTIS OpenRB-150 · TTL bus",
+      "qty": 1,
+      "cents": 2864,
+      "grams": 13,
+      "source": "https://robotis.us/products/openrb-150",
+      "section": "Case",
+      "estimate": false
+    },
+    {
+      "item": "Phone interface",
+      "model": "Seeed Studio XIAO ESP32S3 · Bluetooth LE",
+      "qty": 1,
+      "cents": 749,
+      "grams": 3,
+      "source": "https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html",
+      "section": "Case",
+      "estimate": true
+    },
+    {
+      "item": "Balance sensor",
+      "model": "Adafruit LSM6DS3TR-C · accelerometer and gyroscope",
+      "qty": 1,
+      "cents": 995,
+      "grams": 1.7,
+      "source": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/4503/16637690",
+      "section": "Case",
+      "estimate": false
+    },
+    {
+      "item": "Battery",
+      "model": "LiperiAir 4S · 550 mAh, 14.8 V, XT30",
+      "qty": 1,
+      "cents": 1399,
+      "grams": 57,
+      "source": "https://rcbattery.com/liperiair-550mah-4s-100c-14-8v-lipo-battery-with-xt30-plug.html",
+      "section": "Case",
+      "estimate": false
+    },
+    {
+      "item": "Leg regulator",
+      "model": "Pololu D42V110F9 · 9 V, 10 A",
+      "qty": 1,
+      "cents": 6995,
+      "grams": 15,
+      "source": "https://www.pololu.com/product/5676",
+      "section": "Case",
+      "estimate": false
+    },
+    {
+      "item": "Logic regulator",
+      "model": "Pololu D24V10F5 · 5 V, 1 A",
+      "qty": 1,
+      "cents": 1395,
+      "grams": 1,
+      "source": "https://www.pololu.com/product/2831",
+      "section": "Case",
+      "estimate": false
+    },
+    {
+      "item": "Power and safety board",
+      "model": "Fused branches, cutoff, signal routing and loom",
+      "qty": 1,
+      "cents": 2405,
+      "grams": 27,
+      "source": null,
+      "section": "Case",
+      "estimate": true
+    },
+    {
+      "item": "Smart joints",
+      "model": "ROBOTIS DYNAMIXEL XC330-T288-T · five per leg",
+      "qty": 10,
+      "cents": 103390,
+      "grams": 230,
+      "source": "https://robotis.us/products/dynamixel-xc330-t288-t",
+      "section": "Legs",
+      "estimate": false
+    },
+    {
+      "item": "Contact sensors",
+      "model": "SparkFun small force sensors · heel and toe on each side",
+      "qty": 4,
+      "cents": 4380,
+      "grams": 2,
+      "source": "https://www.sparkfun.com/force-sensitive-resistor-small.html",
+      "section": "Legs",
+      "estimate": true
+    },
+    {
+      "item": "Joint brackets",
+      "model": "Custom aluminum frames, pivot supports and screws",
+      "qty": 10,
+      "cents": 8500,
+      "grams": 55,
+      "source": null,
+      "section": "Legs",
+      "estimate": true
+    },
+    {
+      "item": "Leg links",
+      "model": "45 mm thigh and shin, left and right",
+      "qty": 4,
+      "cents": 3400,
+      "grams": 25,
+      "source": null,
+      "section": "Legs",
+      "estimate": true
+    },
+    {
+      "item": "Foot assemblies",
+      "model": "42 × 76 mm plates with rubber soles and pressure pads",
+      "qty": 2,
+      "cents": 2400,
+      "grams": 32,
+      "source": null,
+      "section": "Legs",
+      "estimate": true
+    },
+    {
+      "item": "Shoulder and elbow servos",
+      "model": "KST X06 V6.0 · three per arm",
+      "qty": 6,
+      "cents": 23994,
+      "grams": 36,
+      "source": "https://kstservos.com/collections/x-series/products/x06-v6-0-hv-micro-digital-metal-gear-glider-1-8kg-torque-servo-motor",
+      "section": "Arms",
+      "estimate": false
+    },
+    {
+      "item": "Arm regulator",
+      "model": "Pololu D36V50F6 · 6 V, 5.5 A",
+      "qty": 1,
+      "cents": 4495,
+      "grams": 7,
+      "source": "https://www.pololu.com/product/4092",
+      "section": "Arms",
+      "estimate": false
+    },
+    {
+      "item": "Servo controller",
+      "model": "Adafruit PCA9685 · 16 channels, bare board",
+      "qty": 1,
+      "cents": 1495,
+      "grams": 5.5,
+      "source": "https://www.adafruit.com/product/815",
+      "section": "Arms",
+      "estimate": false
+    },
+    {
+      "item": "Arm links and hands",
+      "model": "47 + 45 mm links, horns, pivots and soft palms",
+      "qty": 2,
+      "cents": 4000,
+      "grams": 28,
+      "source": null,
+      "section": "Arms",
+      "estimate": true
+    }
+  ],
+  "notes": [
+    "USD estimate for one prototype with ten leg motors and six arm servos. Each row covers the full quantity. The phone, charger, tools, labor, shipping and tax are extra.",
+    "ROBOTIS lists an extended lead time for XC330-T288-T. Check availability for all ten before ordering.",
+    "Fabrication, wiring and some installed weights are estimates. The phone interface, gait and self-balancing controls still need development and testing.",
+    "Concept only. Begin with a support rig and a dummy phone. No unsupported walking or carrying capacity has been demonstrated."
+  ]
+}
